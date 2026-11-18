@@ -1,16 +1,27 @@
-## Hi there 👋
 
-<!--
-**KaungMyat520/kaungmyat520** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Kaung Myat 👋
 
-Here are some ideas to get you started:
+## About Me
+I'm a Computer Science student at Leeds Beckett University in the UK.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm interested in programming, technology and learning new skills.
+
+## My Skills
+- Python (Beginner)
+- Git and GitHub
+- Problem Solving
+- Teamwork
+
+## My Interests
+- Football
+- Gym and Fitness
+- Technology
+- Travelling
+
+## My Goals
+- Improve my Python programming skills.
+- Learn more about software development.
+- Become a professional programmer.
+
+## My Programming Portfolio
+[View My Portfolio](https://github.com/lbu-focp-2026/computer-programming-programming-portfolio-kaungmyat520)
