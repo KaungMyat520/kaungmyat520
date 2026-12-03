@@ -7,7 +7,7 @@ I'm a Computer Science student at Leeds Beckett University in the UK.
 I'm interested in programming, technology and learning new skills.
 
 ## My Skills
-- Python (Beginner)
+- Python 
 - Git and GitHub
 - Problem Solving
 - Teamwork
